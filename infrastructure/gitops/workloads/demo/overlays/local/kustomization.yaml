@@ -6,7 +6,7 @@ resources:
 
 replicas:
   - name: nginx-demo
-    count: 2
+    count: 3
 
 commonAnnotations:
   environment: local
